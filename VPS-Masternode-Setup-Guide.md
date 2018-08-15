@@ -49,20 +49,20 @@ Substitute it with your own values and without the “<>”s
 
 6) Log in to your VPS console as root or sudo user and copy paste lines:
 
-    cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y 
+    `cd ~ && sudo apt-get update && sudo apt-get install unzip nano libboost-system-dev libboost-filesystem-dev libboost-program-options-dev libboost-thread-dev software-properties-common -y` 
 
-    sudo add-apt-repository ppa:bitcoin/bitcoin -y
+    `sudo add-apt-repository ppa:bitcoin/bitcoin -y`
 
-    sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/BloodBoundCoin/bond/releases/download/1.0.0.0/Ubuntu16.04.zip && unzip Ubuntu16.04.zip
+    `sudo apt-get update && sudo apt-get install libdb4.8-dev libdb4.8++-dev libminiupnpc-dev libevent-2.0-5 libevent-pthreads-2.0-5 libevent-dev -y && wget https://github.com/BloodBoundCoin/bond/releases/download/1.0.0.0/Ubuntu16.04.zip && unzip Ubuntu16.04.zip`
 
-    ./BLOOD_BOUND_MASTERNODEd
+    `./BLOOD_BOUND_MASTERNODEd`
     
 
 Configuration Cont.
 
 7) Now on the VPS, edit the BLOOD BOUND MASTERNODE configuration file:
 
-    nano ~/.BOND/BOND.conf
+    `nano ~/.BOND/BOND.conf`
 
   Make the config look like this:
 
